@@ -62,12 +62,6 @@ In the notebook, change the `pd.read_csv(...)` path in the second code cell to w
 |---|---|
 | [`project-2.ipynb`](project-2.ipynb) | The full analysis: EDA, preprocessing, model and evaluation |
 
-## Ideas for next steps
-
-- Compare against other classifiers (random forest, SVM) and cross-validate.
-- Report recall for the malignant class first, since a missed malignancy costs the most.
-- Put the preprocessing and model in a scikit-learn `Pipeline`.
-
 ## Author
 
 **Macharla Naga Manoj Reddy** · [GitHub](https://github.com/MacharlaNagamanojreddy) · [LinkedIn](https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/)
